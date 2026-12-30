@@ -123,8 +123,7 @@ console.log(list.getNode(20)?.value); // 20
 A hierarchical structure where nodes can branch into child nodes.
 
 ```ts
-import { Tree } from '@sourceouverte/tsds';
-import Node from '@sourceouverte/tsds/dist/tree/node';
+import { Tree, Node } from '@sourceouverte/tsds';
 
 const root = new Node<number>(1, []);
 const left = new Node<number>(2, []);
@@ -141,8 +140,7 @@ console.log(tree.getNode(root.id)?.value); // 1
 A structure of vertices connected by edges, suitable for representing networks and relationships.
 
 ```ts
-import { Graph } from '@sourceouverte/tsds';
-import Vertex from '@sourceouverte/tsds/dist/graph/vertex';
+import { Graph, Vertex } from '@sourceouverte/tsds';
 
 const graph = new Graph<number>();
 const a = new Vertex<number>(1);
